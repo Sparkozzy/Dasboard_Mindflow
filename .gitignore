@@ -1,0 +1,33 @@
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+ENV/
+
+# Credenciais
+.env
+.env.local
+.env.production
+secrets.json
+credentials.json
+token.pickle
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp
